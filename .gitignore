@@ -1,0 +1,68 @@
+# -----------------------
+# Eclipse specific files
+# -----------------------
+.project
+.classpath
+.settings/
+bin/
+
+# -----------------------
+# IntelliJ IDEA (if used)
+# -----------------------
+.idea/
+*.iml
+out/
+
+# -----------------------
+# Java build outputs
+# -----------------------
+target/
+*.class
+
+# -----------------------
+# Logs & reports
+# -----------------------
+*.log
+/test-output/        # TestNG default reports
+/extent-reports/     # ExtentReports outputs
+/reports/            # Custom reports folder (if used)
+/cucumber-reports/   # Cucumber HTML/JSON reports
+/allure-results/     # Allure test results
+/allure-report/
+
+# -----------------------
+# OS specific files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Maven Wrapper files (optional)
+# -----------------------
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# -----------------------
+# Node/npm (if Playwright/Cypress also used)
+# -----------------------
+node_modules/
+package-lock.json
+yarn.lock
+
+# -----------------------
+# Selenium / WebDrivers
+# -----------------------
+chromedriver.exe
+geckodriver.exe
+msedgedriver.exe
+chromedriver
+geckodriver
+msedgedriver
+
+# -----------------------
+# Environment/credentials
+# -----------------------
+*.env
+*.properties
+config/*.properties
+
