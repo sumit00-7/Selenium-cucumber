@@ -15,8 +15,8 @@ public class LoginSteps {
     @Given("I launch the browser")
     public void i_launch_the_browser() {
         driver = new ChromeDriver();
-        driver.manage().window().maximize();
         loginPage = new LoginPage(driver);
+        driver.manage().window().maximize();
     }
 
     @When("I open the login page")
@@ -37,7 +37,8 @@ public class LoginSteps {
 
     @Then("I should be navigated to the home page")
     public void i_should_be_navigated_to_the_home_page() {
-        Assert.assertTrue(loginPage.getTitle().contains("Home")); 
+    	boolean isDashboardVisible = loginPage.isDashboardVisible();
+        Assert.assertTrue(isDashboardVisible, "Dashboard is not visible!");
         driver.quit();
     }
 }
